@@ -26705,3 +26705,2884 @@
   message: 'HTTP Request',
   timestamp: '2025-08-28 08:51:10'
 }
+{
+  service: 'placex-server',
+  module: 'FileUploadMiddleware',
+  filename: 'student_template(5)-1756353106755-474166270.xlsx',
+  originalname: 'student_template(5).xlsx',
+  size: 19319,
+  mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  level: 'info',
+  message: 'File uploaded successfully',
+  timestamp: '2025-08-28 09:21:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756353106755-474166270.xlsx',
+  originalName: 'student_template(5).xlsx',
+  level: 'info',
+  message: 'Processing student update Excel',
+  timestamp: '2025-08-28 09:21:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756353106755-474166270.xlsx',
+  level: 'info',
+  message: 'Starting Excel processing',
+  timestamp: '2025-08-28 09:21:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  rollNumber: 'CS001',
+  fullName: 'John Doe',
+  primaryEmail: 'john@example.com',
+  languages: [ 'Tamil', 'English' ],
+  languagesType: 'object',
+  languagesIsArray: true,
+  level: 'debug',
+  message: 'Processed student row',
+  timestamp: '2025-08-28 09:21:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  level: 'info',
+  message: 'Excel processing completed: 1 valid rows, 0 errors',
+  timestamp: '2025-08-28 09:21:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  rollNumber: 'CS001',
+  level: 'error',
+  message: 'Failed to update student: Student with roll number CS001 not found',
+  timestamp: '2025-08-28 09:22:06'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  totalRows: 1,
+  successfulUpdates: 0,
+  failedUpdates: 1,
+  level: 'info',
+  message: 'Excel update processing completed',
+  timestamp: '2025-08-28 09:22:06'
+}
+{
+  service: 'placex-server',
+  method: 'PUT',
+  url: '/bulk-update',
+  statusCode: 200,
+  duration: '20082ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:22:06'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:25:37'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '5399ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:25:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:03'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:04'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:04'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '12514ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:04'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:06'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:08'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '2137ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:08'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:11'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '1388ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:11'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:13'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '1728ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:13'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '738ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:14'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 304,
+  duration: '1197ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:17'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:27'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '1163ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:27'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:33:30'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '1502ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:30'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 304,
+  duration: '792ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:31'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 304,
+  duration: '846ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:33:33'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:08'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:08'
+}
+{
+  message: 'Connected to cloud MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 7729,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-08-28 09:35:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 09:38:32'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '4084ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:38:32'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 304,
+  duration: '7176ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:38:40'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:31'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-08-28 09:59:31'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '30016ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 09:59:32'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 10:00:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 10:00:02'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-08-28 10:00:02'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 12,
+    eligibleStudents: 11,
+    placedStudents: 1,
+    unplacedStudents: 11,
+    gender: { male: 7, female: 5, other: 0 },
+    placementRate: 8.3
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:00:10'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '17893ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:10'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1241ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:16'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Student 12C deleted successfully',
+  timestamp: '2025-08-28 10:00:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  rollNumber: '12C',
+  level: 'info',
+  message: 'Student deleted successfully',
+  timestamp: '2025-08-28 10:00:53'
+}
+{
+  service: 'placex-server',
+  method: 'DELETE',
+  url: '/12C',
+  statusCode: 200,
+  duration: '2314ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:53'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1166ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:54'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1166ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 11,
+    eligibleStudents: 10,
+    placedStudents: 1,
+    unplacedStudents: 10,
+    gender: { male: 6, female: 5, other: 0 },
+    placementRate: 9.1
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:00:56'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '2939ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:00:56'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Student 22EER023 deleted successfully',
+  timestamp: '2025-08-28 10:01:02'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  rollNumber: '22EER023',
+  level: 'info',
+  message: 'Student deleted successfully',
+  timestamp: '2025-08-28 10:01:02'
+}
+{
+  service: 'placex-server',
+  method: 'DELETE',
+  url: '/22EER023',
+  statusCode: 200,
+  duration: '895ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:02'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '905ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:03'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1098ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:03'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 10,
+    eligibleStudents: 10,
+    placedStudents: 0,
+    unplacedStudents: 10,
+    gender: { male: 5, female: 5, other: 0 },
+    placementRate: 0
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:01:03'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '1479ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:04'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Student 22EER018 deleted successfully',
+  timestamp: '2025-08-28 10:01:07'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  rollNumber: '22EER018',
+  level: 'info',
+  message: 'Student deleted successfully',
+  timestamp: '2025-08-28 10:01:07'
+}
+{
+  service: 'placex-server',
+  method: 'DELETE',
+  url: '/22EER018',
+  statusCode: 200,
+  duration: '1273ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:07'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 9,
+    eligibleStudents: 9,
+    placedStudents: 0,
+    unplacedStudents: 9,
+    gender: { male: 4, female: 5, other: 0 },
+    placementRate: 0
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:01:08'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '1701ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:08'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1710ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:08'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1783ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:08'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Student C010 updated successfully on cloud',
+  timestamp: '2025-08-28 10:01:19'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Student C010 updated successfully on local',
+  timestamp: '2025-08-28 10:01:19'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  rollNumber: 'C010',
+  level: 'info',
+  message: 'Student updated successfully',
+  timestamp: '2025-08-28 10:01:19'
+}
+{
+  service: 'placex-server',
+  method: 'PUT',
+  url: '/C010',
+  statusCode: 200,
+  duration: '1917ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:19'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '766ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:20'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '1033ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:20'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 9,
+    eligibleStudents: 8,
+    placedStudents: 1,
+    unplacedStudents: 8,
+    gender: { male: 4, female: 5, other: 0 },
+    placementRate: 11.1
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:01:20'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '1090ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:20'
+}
+{
+  service: 'placex-server',
+  module: 'FileUploadMiddleware',
+  filename: 'student_template(5)-1756355505853-894507515.xlsx',
+  originalname: 'student_template(5).xlsx',
+  size: 19319,
+  mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  level: 'info',
+  message: 'File uploaded successfully',
+  timestamp: '2025-08-28 10:01:45'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756355505853-894507515.xlsx',
+  originalName: 'student_template(5).xlsx',
+  level: 'info',
+  message: 'Processing student update Excel',
+  timestamp: '2025-08-28 10:01:45'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756355505853-894507515.xlsx',
+  level: 'info',
+  message: 'Starting Excel processing',
+  timestamp: '2025-08-28 10:01:45'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  rollNumber: 'CS001',
+  fullName: 'John Doe',
+  primaryEmail: 'john@example.com',
+  languages: [ 'Tamil', 'English' ],
+  languagesType: 'object',
+  languagesIsArray: true,
+  level: 'debug',
+  message: 'Processed student row',
+  timestamp: '2025-08-28 10:01:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  level: 'info',
+  message: 'Excel processing completed: 1 valid rows, 0 errors',
+  timestamp: '2025-08-28 10:01:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  rollNumber: 'CS001',
+  level: 'error',
+  message: 'Failed to update student: Student with roll number CS001 not found',
+  timestamp: '2025-08-28 10:01:47'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  totalRows: 1,
+  successfulUpdates: 0,
+  failedUpdates: 1,
+  level: 'info',
+  message: 'Excel update processing completed',
+  timestamp: '2025-08-28 10:01:47'
+}
+{
+  service: 'placex-server',
+  method: 'PUT',
+  url: '/bulk-update',
+  statusCode: 200,
+  duration: '1548ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:01:47'
+}
+{
+  service: 'placex-server',
+  module: 'FileUploadMiddleware',
+  filename: 'student_template(5)-1756355528272-506163071.xlsx',
+  originalname: 'student_template(5).xlsx',
+  size: 19319,
+  mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  level: 'info',
+  message: 'File uploaded successfully',
+  timestamp: '2025-08-28 10:02:08'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756355528272-506163071.xlsx',
+  originalName: 'student_template(5).xlsx',
+  additionalData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science'
+  },
+  level: 'info',
+  message: 'Processing student Excel upload',
+  timestamp: '2025-08-28 10:02:08'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756355528272-506163071.xlsx',
+  level: 'info',
+  message: 'Starting Excel processing',
+  timestamp: '2025-08-28 10:02:08'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  rollNumber: 'CS001',
+  fullName: 'John Doe',
+  primaryEmail: 'john@example.com',
+  languages: [ 'Tamil', 'English' ],
+  languagesType: 'object',
+  languagesIsArray: true,
+  level: 'debug',
+  message: 'Processed student row',
+  timestamp: '2025-08-28 10:02:08'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  level: 'info',
+  message: 'Excel processing completed: 1 valid rows, 0 errors',
+  timestamp: '2025-08-28 10:02:08'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  rollNumber: 'CS001',
+  level: 'error',
+  message: "Failed to create student in cloud database: Duplicate entry 'CS001' for key 'students.roll_number'",
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: 'CS001',
+  level: 'error',
+  message: "Failed to create student: Duplicate entry 'CS001' for key 'students.roll_number'",
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science',
+    fullName: 'John Doe',
+    firstName: 'John',
+    lastName: 'Doe',
+    rollNumber: 'CS001',
+    gender: 'Male',
+    dateOfBirth: '2000-01-15',
+    primaryMobile: '9876543210',
+    primaryEmail: 'john@example.com',
+    collegeEmail: 'john.cs@college.edu',
+    tenthPercentage: 85.5,
+    twelfthPercentage: 78.2,
+    cgpa: 8.5,
+    currentArrears: 0,
+    historyOfArrears: 1,
+    nativeAddress: '123 Main St',
+    presentAddress: '456 College St',
+    nativeLocation: 'Chennai',
+    fatherName: 'John Sr.',
+    fatherOccupation: 'Engineer',
+    fatherMobile: '9876543211',
+    motherName: 'Jane Doe',
+    motherOccupation: 'Teacher',
+    motherMobile: '9876543212',
+    community: 'OC',
+    nationality: 'Indian',
+    admissionMode: 'Merit',
+    firstGraduate: false,
+    motherTongue: 'Tamil',
+    languages: [ 'Tamil', 'English' ],
+    aadharNumber: '123456789012',
+    panNumber: 'ABCDE1234F',
+    gpaSem1: 8.2,
+    gpaSem2: 8.3,
+    gpaSem3: 8.1,
+    gpaSem4: 8.4,
+    gpaSem5: 8.5,
+    gpaSem6: 8.6,
+    gpaSem7: 8.7,
+    gpaSem8: 8.8,
+    leetcodeId: 'john_leetcode',
+    githubId: 'john_github',
+    linkedinId: 'john_linkedin',
+    sportsDetails: 'Cricket, Football'
+  },
+  level: 'warn',
+  message: "Failed to create student in batch: Duplicate entry 'CS001' for key 'students.roll_number'",
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Bulk create completed: 0 successful, 1 failed',
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  totalRows: 1,
+  validRows: 1,
+  successfulCreations: 0,
+  failedCreations: 1,
+  level: 'info',
+  message: 'Excel upload processing completed',
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  method: 'POST',
+  url: '/upload',
+  statusCode: 200,
+  duration: '1853ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:02:10'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 304,
+  duration: '814ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:02:30'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 9,
+    eligibleStudents: 8,
+    placedStudents: 1,
+    unplacedStudents: 8,
+    gender: { male: 4, female: 5, other: 0 },
+    placementRate: 11.1
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-08-28 10:02:30'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 304,
+  duration: '1614ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 10:02:30'
+}
+{
+  service: 'placex-server',
+  module: 'FileUploadMiddleware',
+  filename: 'student_template(5)-1756359615314-395889282.xlsx',
+  originalname: 'student_template(5).xlsx',
+  size: 6726,
+  mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  level: 'info',
+  message: 'File uploaded successfully',
+  timestamp: '2025-08-28 11:10:15'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756359615314-395889282.xlsx',
+  originalName: 'student_template(5).xlsx',
+  additionalData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science'
+  },
+  level: 'info',
+  message: 'Processing student Excel upload',
+  timestamp: '2025-08-28 11:10:15'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756359615314-395889282.xlsx',
+  level: 'info',
+  message: 'Starting Excel processing',
+  timestamp: '2025-08-28 11:10:15'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  rollNumber: 'CS001',
+  fullName: 'John Doe',
+  primaryEmail: 'john@example.com',
+  languages: [ 'Tamil', 'English' ],
+  languagesType: 'object',
+  languagesIsArray: true,
+  level: 'debug',
+  message: 'Processed student row',
+  timestamp: '2025-08-28 11:10:15'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  level: 'info',
+  message: 'Excel processing completed: 1 valid rows, 0 errors',
+  timestamp: '2025-08-28 11:10:15'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  rollNumber: 'CS001',
+  level: 'error',
+  message: 'Failed to get student by roll number: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:10:45'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: 'CS001',
+  level: 'error',
+  message: 'Failed to create student: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:10:45'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science',
+    fullName: 'John Doe',
+    firstName: 'John',
+    lastName: 'Doe',
+    rollNumber: 'CS001',
+    gender: 'Male',
+    dateOfBirth: '2000-01-15',
+    primaryMobile: '9876543210',
+    primaryEmail: 'john@example.com',
+    collegeEmail: 'john.cs@college.edu',
+    tenthPercentage: 85.5,
+    twelfthPercentage: 78.2,
+    cgpa: 8.5,
+    currentArrears: 0,
+    historyOfArrears: 1,
+    nativeAddress: '123 Main St',
+    presentAddress: '456 College St',
+    nativeLocation: 'Chennai',
+    fatherName: 'John Sr.',
+    fatherOccupation: 'Engineer',
+    fatherMobile: '9876543211',
+    motherName: 'Jane Doe',
+    motherOccupation: 'Teacher',
+    motherMobile: '9876543212',
+    community: 'OC',
+    nationality: 'Indian',
+    admissionMode: 'Merit',
+    firstGraduate: false,
+    motherTongue: 'Tamil',
+    languages: [ 'Tamil', 'English' ],
+    aadharNumber: '123456789012',
+    panNumber: 'ABCDE1234F',
+    gpaSem1: 8.2,
+    gpaSem2: 8.3,
+    gpaSem3: 8.1,
+    gpaSem4: 8.4,
+    gpaSem5: null,
+    gpaSem6: 8.6,
+    gpaSem7: 8.7,
+    gpaSem8: 8.8,
+    leetcodeId: 'john_leetcode',
+    githubId: 'john_github',
+    linkedinId: 'john_linkedin',
+    sportsDetails: 'Cricket, Football'
+  },
+  level: 'warn',
+  message: 'Failed to create student in batch: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:10:45'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Bulk create completed: 0 successful, 1 failed',
+  timestamp: '2025-08-28 11:10:45'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  totalRows: 1,
+  validRows: 1,
+  successfulCreations: 0,
+  failedCreations: 1,
+  level: 'info',
+  message: 'Excel upload processing completed',
+  timestamp: '2025-08-28 11:10:45'
+}
+{
+  service: 'placex-server',
+  module: 'FileUploadMiddleware',
+  filename: 'student_template(5)-1756359646348-586618596.xlsx',
+  originalname: 'student_template(5).xlsx',
+  size: 6726,
+  mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  level: 'info',
+  message: 'File uploaded successfully',
+  timestamp: '2025-08-28 11:10:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756359646348-586618596.xlsx',
+  originalName: 'student_template(5).xlsx',
+  additionalData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science'
+  },
+  level: 'info',
+  message: 'Processing student Excel upload',
+  timestamp: '2025-08-28 11:10:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  filePath: '/home/dharun/Project/placex/server/uploads/student_template(5)-1756359646348-586618596.xlsx',
+  level: 'info',
+  message: 'Starting Excel processing',
+  timestamp: '2025-08-28 11:10:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  rollNumber: 'CS001',
+  fullName: 'John Doe',
+  primaryEmail: 'john@example.com',
+  languages: [ 'Tamil', 'English' ],
+  languagesType: 'object',
+  languagesIsArray: true,
+  level: 'debug',
+  message: 'Processed student row',
+  timestamp: '2025-08-28 11:10:46'
+}
+{
+  service: 'placex-server',
+  module: 'ExcelProcessor',
+  level: 'info',
+  message: 'Excel processing completed: 1 valid rows, 0 errors',
+  timestamp: '2025-08-28 11:10:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '30051ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:14'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:15'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  rollNumber: 'CS001',
+  level: 'error',
+  message: 'Failed to get student by roll number: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:44'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: 'CS001',
+  level: 'error',
+  message: 'Failed to create student: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:44'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  studentData: {
+    academicYear: '2024-25',
+    course: 'B.Tech',
+    department: 'Computer Science',
+    fullName: 'John Doe',
+    firstName: 'John',
+    lastName: 'Doe',
+    rollNumber: 'CS001',
+    gender: 'Male',
+    dateOfBirth: '2000-01-15',
+    primaryMobile: '9876543210',
+    primaryEmail: 'john@example.com',
+    collegeEmail: 'john.cs@college.edu',
+    tenthPercentage: 85.5,
+    twelfthPercentage: 78.2,
+    cgpa: 8.5,
+    currentArrears: 0,
+    historyOfArrears: 1,
+    nativeAddress: '123 Main St',
+    presentAddress: '456 College St',
+    nativeLocation: 'Chennai',
+    fatherName: 'John Sr.',
+    fatherOccupation: 'Engineer',
+    fatherMobile: '9876543211',
+    motherName: 'Jane Doe',
+    motherOccupation: 'Teacher',
+    motherMobile: '9876543212',
+    community: 'OC',
+    nationality: 'Indian',
+    admissionMode: 'Merit',
+    firstGraduate: false,
+    motherTongue: 'Tamil',
+    languages: [ 'Tamil', 'English' ],
+    aadharNumber: '123456789012',
+    panNumber: 'ABCDE1234F',
+    gpaSem1: 8.2,
+    gpaSem2: 8.3,
+    gpaSem3: 8.1,
+    gpaSem4: 8.4,
+    gpaSem5: null,
+    gpaSem6: 8.6,
+    gpaSem7: 8.7,
+    gpaSem8: 8.8,
+    leetcodeId: 'john_leetcode',
+    githubId: 'john_github',
+    linkedinId: 'john_linkedin',
+    sportsDetails: 'Cricket, Football'
+  },
+  level: 'warn',
+  message: 'Failed to create student in batch: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:44'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  level: 'info',
+  message: 'Bulk create completed: 0 successful, 1 failed',
+  timestamp: '2025-08-28 11:11:44'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  totalRows: 1,
+  validRows: 1,
+  successfulCreations: 0,
+  failedCreations: 1,
+  level: 'info',
+  message: 'Excel upload processing completed',
+  timestamp: '2025-08-28 11:11:44'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: connect ETIMEDOUT',
+  timestamp: '2025-08-28 11:11:46'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'connect ETIMEDOUT',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-08-28 11:11:46'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:19:31'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:19:31'
+}
+{
+  service: 'placex-server',
+  level: 'warn',
+  message: 'Cloud database connection failed, will operate in local-only mode:',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 3628,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 09:20:01'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  error: 'Route / not found',
+  stack: 'AppError: Route / not found\n' +
+    '    at handleNotFound (/home/dharun/Project/placex/server/middleware/errorHandler.js:150:19)\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9\n' +
+    '    at processParams (/home/dharun/Project/placex/server/node_modules/router/index.js:582:12)\n' +
+    '    at next (/home/dharun/Project/placex/server/node_modules/router/index.js:291:5)\n' +
+    '    at /home/dharun/Project/placex/server/server.js:131:13\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9',
+  url: '/',
+  method: 'GET',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  body: undefined,
+  level: 'error',
+  message: 'Global error handler triggered',
+  timestamp: '2025-09-02 09:22:01'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 404,
+  duration: '55ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:22:01'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  error: 'Route /favicon.ico not found',
+  stack: 'AppError: Route /favicon.ico not found\n' +
+    '    at handleNotFound (/home/dharun/Project/placex/server/middleware/errorHandler.js:150:19)\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9\n' +
+    '    at processParams (/home/dharun/Project/placex/server/node_modules/router/index.js:582:12)\n' +
+    '    at next (/home/dharun/Project/placex/server/node_modules/router/index.js:291:5)\n' +
+    '    at /home/dharun/Project/placex/server/server.js:131:13\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9',
+  url: '/favicon.ico',
+  method: 'GET',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  body: undefined,
+  level: 'error',
+  message: 'Global error handler triggered',
+  timestamp: '2025-09-02 09:22:01'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/favicon.ico',
+  statusCode: 404,
+  duration: '14ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:22:01'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:22:19'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-09-02 09:22:19'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 500,
+  duration: '18ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:22:19'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  error: 'Route /favicon.ico not found',
+  stack: 'AppError: Route /favicon.ico not found\n' +
+    '    at handleNotFound (/home/dharun/Project/placex/server/middleware/errorHandler.js:150:19)\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9\n' +
+    '    at processParams (/home/dharun/Project/placex/server/node_modules/router/index.js:582:12)\n' +
+    '    at next (/home/dharun/Project/placex/server/node_modules/router/index.js:291:5)\n' +
+    '    at /home/dharun/Project/placex/server/server.js:131:13\n' +
+    '    at Layer.handleRequest (/home/dharun/Project/placex/server/node_modules/router/lib/layer.js:152:17)\n' +
+    '    at trimPrefix (/home/dharun/Project/placex/server/node_modules/router/index.js:342:13)\n' +
+    '    at /home/dharun/Project/placex/server/node_modules/router/index.js:297:9',
+  url: '/favicon.ico',
+  method: 'GET',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  body: undefined,
+  level: 'error',
+  message: 'Global error handler triggered',
+  timestamp: '2025-09-02 09:22:19'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/favicon.ico',
+  statusCode: 404,
+  duration: '7ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:22:19'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '37ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:53'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '30ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 500,
+  duration: '33ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:54'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:55'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-09-02 09:23:55'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 500,
+  duration: '11ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:55'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '34ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:57'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '21ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:23:58'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:24:43'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:24:43'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:24:55'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:24:55'
+}
+{
+  service: 'placex-server',
+  level: 'warn',
+  message: 'Cloud database connection failed, will operate in local-only mode:',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 4072,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 09:25:25'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:27:53'
+}
+{
+  error: TypeError: listener is not a function
+      at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5),
+  level: 'error',
+  message: 'unhandledRejection: listener is not a function\n' +
+    'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  stack: 'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  rejection: true,
+  date: 'Tue Sep 02 2025 09:27:53 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 5077,
+    uid: 1000,
+    gid: 1000,
+    cwd: '/home/dharun/Project/placex/server',
+    execPath: '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+    version: 'v21.7.3',
+    argv: [
+      '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+      '/home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs'
+    ],
+    memoryUsage: {
+      rss: 248950784,
+      heapTotal: 155254784,
+      heapUsed: 106535920,
+      external: 13169356,
+      arrayBuffers: 4838891
+    }
+  },
+  os: { loadavg: [ 2.51, 2.1, 1.29 ], uptime: 904.18 },
+  trace: [
+    {
+      column: 12,
+      file: 'file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs',
+      function: null,
+      line: 1165,
+      method: null,
+      native: false
+    },
+    {
+      column: 5,
+      file: 'node:internal/process/task_queues',
+      function: 'processTicksAndRejections',
+      line: 95,
+      method: null,
+      native: false
+    }
+  ],
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:27:53'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:27:58'
+}
+{
+  error: TypeError: listener is not a function
+      at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5),
+  level: 'error',
+  message: 'unhandledRejection: listener is not a function\n' +
+    'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  stack: 'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  rejection: true,
+  date: 'Tue Sep 02 2025 09:27:58 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 5130,
+    uid: 1000,
+    gid: 1000,
+    cwd: '/home/dharun/Project/placex/server',
+    execPath: '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+    version: 'v21.7.3',
+    argv: [
+      '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+      '/home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs'
+    ],
+    memoryUsage: {
+      rss: 253030400,
+      heapTotal: 156934144,
+      heapUsed: 127659552,
+      external: 15036576,
+      arrayBuffers: 6700988
+    }
+  },
+  os: { loadavg: [ 2.39, 2.08, 1.28 ], uptime: 908.7 },
+  trace: [
+    {
+      column: 12,
+      file: 'file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs',
+      function: null,
+      line: 1165,
+      method: null,
+      native: false
+    },
+    {
+      column: 5,
+      file: 'node:internal/process/task_queues',
+      function: 'processTicksAndRejections',
+      line: 95,
+      method: null,
+      native: false
+    }
+  ],
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:27:58'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:28:07'
+}
+{
+  error: TypeError: listener is not a function
+      at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5),
+  level: 'error',
+  message: 'unhandledRejection: listener is not a function\n' +
+    'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  stack: 'TypeError: listener is not a function\n' +
+    '    at Server.<anonymous> (file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs:1165:12)\n' +
+    '    at processTicksAndRejections (node:internal/process/task_queues:95:5)',
+  rejection: true,
+  date: 'Tue Sep 02 2025 09:28:07 GMT+0530 (India Standard Time)',
+  process: {
+    pid: 5178,
+    uid: 1000,
+    gid: 1000,
+    cwd: '/home/dharun/Project/placex/server',
+    execPath: '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+    version: 'v21.7.3',
+    argv: [
+      '/home/dharun/.nvm/versions/node/v21.7.3/bin/node',
+      '/home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs'
+    ],
+    memoryUsage: {
+      rss: 249290752,
+      heapTotal: 154992640,
+      heapUsed: 106580576,
+      external: 14988424,
+      arrayBuffers: 6657959
+    }
+  },
+  os: { loadavg: [ 4.03, 2.43, 1.4 ], uptime: 917.89 },
+  trace: [
+    {
+      column: 12,
+      file: 'file:///home/dharun/.nvm/versions/node/v21.7.3/lib/node_modules/vercel/node_modules/@vercel/node/dist/dev-server.mjs',
+      function: null,
+      line: 1165,
+      method: null,
+      native: false
+    },
+    {
+      column: 5,
+      file: 'node:internal/process/task_queues',
+      function: 'processTicksAndRejections',
+      line: 95,
+      method: null,
+      native: false
+    }
+  ],
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:28:07'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:08'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:08'
+}
+{
+  service: 'placex-server',
+  level: 'warn',
+  message: 'Cloud database connection failed, will operate in local-only mode:',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 5250,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 09:29:38'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '50ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:36'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '24ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:37'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '22ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:41'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Eligible' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { placementStatus: 'Placed' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Male' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: { gender: 'Female' },
+  pagination: { page: 1, limit: 1 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get student statistics',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 500,
+  duration: '19ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 500,
+  duration: '19ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:42'
+}
+{
+  service: 'placex-server',
+  module: 'StudentModel',
+  filters: {},
+  pagination: { page: 1, limit: 50 },
+  level: 'error',
+  message: 'Failed to get students: Cloud db is not connected',
+  timestamp: '2025-09-02 09:48:43'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  error: 'Cloud db is not connected',
+  query: [Object: null prototype] {},
+  level: 'error',
+  message: 'Failed to get students',
+  timestamp: '2025-09-02 09:48:43'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 500,
+  duration: '20ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:48:43'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  level: 'info',
+  message: 'SIGINT received. Starting graceful shutdown...',
+  timestamp: '2025-09-02 09:49:06'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:09'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:09'
+}
+{
+  message: 'Connected to cloud MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:12'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 7134,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 09:49:13'
+}
+{
+  service: 'placex-server',
+  module: 'StudentController',
+  stats: {
+    totalStudents: 9,
+    eligibleStudents: 8,
+    placedStudents: 1,
+    unplacedStudents: 8,
+    gender: { male: 4, female: 5, other: 0 },
+    placementRate: 11.1
+  },
+  level: 'info',
+  message: 'Student statistics retrieved successfully',
+  timestamp: '2025-09-02 09:49:21'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/stats',
+  statusCode: 200,
+  duration: '3524ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:49:21'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/',
+  statusCode: 200,
+  duration: '2301ms',
+  ip: '::ffff:127.0.0.1',
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 09:49:25'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:36'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:36'
+}
