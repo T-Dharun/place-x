@@ -29586,3 +29586,151 @@
   service: 'placex-server',
   timestamp: '2025-09-02 10:02:36'
 }
+{
+  message: 'Connected to cloud MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:40'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 8523,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 10:02:41'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  level: 'info',
+  message: 'SIGINT received. Starting graceful shutdown...',
+  timestamp: '2025-09-02 11:11:05'
+}
+{
+  message: 'Middleware setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:19:33'
+}
+{
+  message: 'Connected to local MySQL database',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:19:33'
+}
+{
+  service: 'placex-server',
+  level: 'warn',
+  message: 'Cloud database connection failed:',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Database tables created successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Database connections initialized successfully',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Operating in local-only mode',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Database setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Routes setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  message: 'Error handling setup completed',
+  level: 'info',
+  service: 'placex-server',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  service: 'placex-server',
+  port: '5000',
+  environment: 'development',
+  pid: 23844,
+  nodeVersion: 'v21.7.3',
+  level: 'info',
+  message: 'Server started successfully',
+  timestamp: '2025-09-02 12:20:03'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/health',
+  statusCode: 200,
+  duration: '13ms',
+  ip: '::1',
+  userAgent: 'curl/8.5.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 12:20:17'
+}
+{
+  service: 'placex-server',
+  method: 'GET',
+  url: '/health',
+  statusCode: 200,
+  duration: '1ms',
+  ip: '::1',
+  userAgent: 'curl/8.5.0',
+  level: 'info',
+  message: 'HTTP Request',
+  timestamp: '2025-09-02 12:20:28'
+}
+{
+  service: 'placex-server',
+  module: 'ErrorHandling',
+  level: 'info',
+  message: 'SIGTERM received. Starting graceful shutdown...',
+  timestamp: '2025-09-02 12:20:37'
+}

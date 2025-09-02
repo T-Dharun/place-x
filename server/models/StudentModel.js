@@ -158,8 +158,13 @@ class StudentModel {
             const insertData = this.prepareDataForInsertion(validatedData);
             
             let studentId = null;
+            const databaseStatus = {
+                cloud: false,
+                local: false,
+                errors: []
+            };
 
-            // Try cloud database first, fallback to local
+            // Try to insert into cloud database
             if (connection.cloud) {
                 try {
                     const cloudConnection = databaseManager.getCloudConnection();
@@ -168,12 +173,15 @@ class StudentModel {
                         Object.values(insertData)
                     );
                     studentId = result.insertId;
+                    databaseStatus.cloud = true;
                     logger.info(`Student ${validatedData.rollNumber} created in cloud database`, { studentId });
                 } catch (cloudError) {
+                    databaseStatus.errors.push(`Cloud DB: ${cloudError.message}`);
                     logger.error(`Failed to create student in cloud database: ${cloudError.message}`, { rollNumber: validatedData.rollNumber });
-                    throw cloudError;
                 }
-            } 
+            }
+            
+            // Try to insert into local database
             if (connection.local) {
                 try {
                     const localConnection = databaseManager.getLocalConnection();
@@ -181,21 +189,30 @@ class StudentModel {
                         this.getInsertQuery(),
                         Object.values(insertData)
                     );
-                    studentId = result.insertId;
+                    if (!studentId) studentId = result.insertId; // Use local ID if cloud failed
+                    databaseStatus.local = true;
                     logger.info(`Student ${validatedData.rollNumber} created in local database`, { studentId });
                 } catch (localError) {
+                    databaseStatus.errors.push(`Local DB: ${localError.message}`);
                     logger.error(`Failed to create student in local database: ${localError.message}`, { rollNumber: validatedData.rollNumber });
-                    throw localError;
                 }
-            } else {
-                throw new Error('No database connection available');
+            }
+
+            // Check if at least one database operation succeeded
+            if (!databaseStatus.cloud && !databaseStatus.local) {
+                throw new Error(`Failed to create student in any database: ${databaseStatus.errors.join(', ')}`);
             }
 
             return {
                 success: true,
                 studentId,
                 rollNumber: validatedData.rollNumber,
-                message: 'Student created successfully'
+                message: 'Student created successfully',
+                databaseStatus: {
+                    cloud: databaseStatus.cloud,
+                    local: databaseStatus.local,
+                    errors: databaseStatus.errors.length > 0 ? databaseStatus.errors : undefined
+                }
             };
 
         } catch (error) {
@@ -361,7 +378,14 @@ async getStudents(filters = {}, pagination = { page: 1, limit: 50 }) {
             const results = {
                 successful: [],
                 failed: [],
-                total: studentsData.length
+                total: studentsData.length,
+                summary: {
+                    cloudSuccess: 0,
+                    localSuccess: 0,
+                    bothSuccess: 0,
+                    partialSuccess: 0,
+                    totalFailed: 0
+                }
             };
 
             // Process in batches
@@ -371,15 +395,26 @@ async getStudents(filters = {}, pagination = { page: 1, limit: 50 }) {
                 for (const studentData of batch) {
                     try {
                         const result = await this.createStudent(studentData);
+                        
+                        // Count success types
+                        if (result.databaseStatus.cloud && result.databaseStatus.local) {
+                            results.summary.bothSuccess++;
+                        } else if (result.databaseStatus.cloud || result.databaseStatus.local) {
+                            results.summary.partialSuccess++;
+                            if (result.databaseStatus.cloud) results.summary.cloudSuccess++;
+                            if (result.databaseStatus.local) results.summary.localSuccess++;
+                        }
+
                         results.successful.push({
                             rollNumber: studentData.rollNumber,
                             fullName: studentData.fullName,
                             primaryEmail: studentData.primaryEmail,
                             course: studentData.course,
                             department: studentData.department,
-                            ...result
+                            databaseStatus: result.databaseStatus
                         });
                     } catch (error) {
+                        results.summary.totalFailed++;
                         results.failed.push({
                             rollNumber: studentData.rollNumber || 'Unknown',
                             error: error.message,
@@ -390,7 +425,7 @@ async getStudents(filters = {}, pagination = { page: 1, limit: 50 }) {
                 }
             }
 
-            logger.info(`Bulk create completed: ${results.successful.length} successful, ${results.failed.length} failed`);
+            logger.info(`Bulk create completed: ${results.successful.length} successful, ${results.failed.length} failed`, results.summary);
             return results;
 
         } catch (error) {
@@ -406,28 +441,53 @@ async getStudents(filters = {}, pagination = { page: 1, limit: 50 }) {
         const connection = databaseManager.getConnectionStatus();
         
         try {
+            let deletedFromCloud = false;
+            let deletedFromLocal = false;
+            const errors = [];
+
             if (connection.cloud) {
-                const cloudConnection = databaseManager.getCloudConnection();
-                await cloudConnection.execute(
-                    'UPDATE students SET is_active = 0, updated_at = CURRENT_TIMESTAMP WHERE roll_number = ?',
-                    [rollNumber]
-                );
-                console.log("Deleted student from cloud db");
-            }
-            if (connection.local) {
-                const localConnection = databaseManager.getCloudConnection();
-                await localConnection.execute(
-                    'UPDATE students SET is_active = 0, updated_at = CURRENT_TIMESTAMP WHERE roll_number = ?',
-                    [rollNumber]
-                );
-                console.log("Deleted student from local db");
+                try {
+                    const cloudConnection = databaseManager.getCloudConnection();
+                    await cloudConnection.execute(
+                        'UPDATE students SET is_active = 0, updated_at = CURRENT_TIMESTAMP WHERE roll_number = ?',
+                        [rollNumber]
+                    );
+                    deletedFromCloud = true;
+                    logger.info(`Student ${rollNumber} deleted from cloud database`);
+                } catch (cloudError) {
+                    errors.push(`Cloud DB: ${cloudError.message}`);
+                    logger.error(`Failed to delete student from cloud database: ${cloudError.message}`, { rollNumber });
+                }
             }
 
-            logger.info(`Student ${rollNumber} deleted successfully`);
+            if (connection.local) {
+                try {
+                    const localConnection = databaseManager.getLocalConnection();
+                    await localConnection.execute(
+                        'UPDATE students SET is_active = 0, updated_at = CURRENT_TIMESTAMP WHERE roll_number = ?',
+                        [rollNumber]
+                    );
+                    deletedFromLocal = true;
+                    logger.info(`Student ${rollNumber} deleted from local database`);
+                } catch (localError) {
+                    errors.push(`Local DB: ${localError.message}`);
+                    logger.error(`Failed to delete student from local database: ${localError.message}`, { rollNumber });
+                }
+            }
+
+            if (!deletedFromCloud && !deletedFromLocal) {
+                throw new Error(`Failed to delete student from any database: ${errors.join(', ')}`);
+            }
+
             return {
                 success: true,
                 rollNumber,
-                message: 'Student deleted successfully'
+                message: 'Student deleted successfully',
+                databaseStatus: {
+                    cloud: deletedFromCloud,
+                    local: deletedFromLocal,
+                    errors: errors.length > 0 ? errors : undefined
+                }
             };
 
         } catch (error) {

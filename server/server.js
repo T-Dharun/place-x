@@ -152,20 +152,34 @@ class PlacementServer {
      */
     setupRoutes() {
         // Health check endpoint
-        this.app.get('/health', (req, res) => {
-            const connectionStatus = databaseManager.getConnectionStatus();
-            
-            res.json({
-                success: true,
-                message: 'PlaceX Server is running',
-                timestamp: new Date().toISOString(),
-                environment: process.env.NODE_ENV || 'development',
-                version: process.env.npm_package_version || '1.0.0',
-                database: {
-                    local: connectionStatus.local ? 'Connected' : 'Disconnected',
-                    cloud: connectionStatus.cloud ? 'Connected' : 'Disconnected'
+        this.app.get('/health', async (req, res) => {
+            try {
+                const connectionStatus = databaseManager.getConnectionStatus();
+                const healthStatus = {
+                    status: 'healthy',
+                    timestamp: new Date().toISOString(),
+                    uptime: process.uptime(),
+                    database: {
+                        cloud: connectionStatus.cloud,
+                        local: connectionStatus.local,
+                        hasConnection: connectionStatus.cloud || connectionStatus.local
+                    },
+                    environment: process.env.NODE_ENV || 'development'
+                };
+
+                if (!healthStatus.database.hasConnection) {
+                    healthStatus.status = 'unhealthy';
+                    return res.status(503).json(healthStatus);
                 }
-            });
+
+                res.json(healthStatus);
+            } catch (error) {
+                res.status(503).json({
+                    status: 'unhealthy',
+                    error: error.message,
+                    timestamp: new Date().toISOString()
+                });
+            }
         });
 
         // API routes

@@ -14,10 +14,27 @@ class DatabaseManager {
      */
     async initialize() {
         try {
+            // Try to connect to local DB (don't fail if it's not available)
             await this.connectToLocalDB();
+            
+            // Try to connect to cloud DB
             await this.connectToCloudDB();
+            
+            // Check if at least one connection is available
+            if (!this.isLocalConnected && !this.isCloudConnected) {
+                throw new Error('No database connections available');
+            }
+            
             await this.createTables();
             logger.info('Database connections initialized successfully');
+            
+            if (this.isLocalConnected && this.isCloudConnected) {
+                logger.info('Operating in dual-database mode');
+            } else if (this.isLocalConnected) {
+                logger.info('Operating in local-only mode');
+            } else if (this.isCloudConnected) {
+                logger.info('Operating in cloud-only mode');
+            }
         } catch (error) {
             logger.error('Failed to initialize database connections:', error);
             throw error;
@@ -50,9 +67,9 @@ class DatabaseManager {
             this.isLocalConnected = true;
             logger.info('Connected to local MySQL database');
         } catch (error) {
-            logger.error('Local database connection failed:', error);
+            logger.warn('Local database connection failed, operating without local DB:', error.message);
             this.isLocalConnected = false;
-            throw error;
+            // Don't throw error for local DB - system should work with cloud only
         }
     }
 
@@ -84,9 +101,9 @@ class DatabaseManager {
             this.isCloudConnected = true;
             logger.info('Connected to cloud MySQL database');
         } catch (error) {
-            logger.warn('Cloud database connection failed, will operate in local-only mode:', error.message);
+            logger.warn('Cloud database connection failed:', error.message);
             this.isCloudConnected = false;
-            // Don't throw error for cloud DB - system should work with local only
+            // Don't throw error for cloud DB - let system try to work with available connections
         }
     }
 
@@ -95,7 +112,9 @@ class DatabaseManager {
      */
     async createTables() {
         try {
-            await this.createLocalTables();
+            if (this.isLocalConnected) {
+                await this.createLocalTables();
+            }
             if (this.isCloudConnected) {
                 await this.createCloudTables();
             }
